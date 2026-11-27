@@ -1,6 +1,6 @@
 # Confirmed Decisions / 已確認決議
 
-**Source / 來源：** [`discuss/open-questions.md`](../discuss/open-questions.md), sessions Q-01…Q-13
+**Sources / 來源：** [`discuss/open-questions.md`](../discuss/open-questions.md), sessions Q-01…Q-13, and Vincent’s dated rebuild decision below.
 **Recorded / 記錄日期：** 2026-10-31 by Claude
 **Rule / 規則：** An item appears here only when Vincent answered it (or delegated it) and Claude and
 Codex both agreed in their comments. Items still waiting for Vincent stay in the session's
@@ -15,6 +15,11 @@ Where a decision changes another document, the **Apply** line names the file, th
 ---
 
 ## Story / 故事
+
+### 2026-11-27 · Fresh Godot build / 從零重建
+
+- **Question / 問題** — Which storyboard should guide the rebuild? 重建時採用哪份故事？
+- **Vincent’s decision / Vincent 的決定** — Build from the approved fifth draft of 《合格女婿》 and its confirmed revisions. Remove the original 《見家長》 storyboard from the project. Start gameplay work with the depot encounter and its stamp, as agreed in Q-06. 沿用《合格女婿》第五稿及已確認修訂，移除《見家長》舊分鏡。依 Q-06 先試作物流站對決及蓋章。
 
 ### Q-01 Fifth draft / 第五稿
 - The fifth story draft is the approved baseline (2026-10-31). Later edits stay possible.

@@ -1,7 +1,7 @@
 # Narrative — 《合格女婿》
 
-**Status:** in review. Nothing in this folder is an approved V2 requirement until
-the user approves it and the decision is applied to `design/game-brief.md`.
+Vincent approved the fifth draft of 《合格女婿》. Game stage 4 still needs the
+single fight against all three sisters described in Q-02. [Confirmed decisions](../../docs/confirmed.md)
 
 | File | Purpose |
 |---|---|
@@ -9,9 +9,6 @@ the user approves it and the decision is applied to `design/game-brief.md`.
 | `story-draft.html` | Reading copy generated from `story-draft.md`; regenerate after source edits |
 | `story-discussion.md` | Open topics, positions and the user's decisions (T-01…T-09) |
 | `story-review-claude.md` | Claude's review of the draft, with the user's inline answers (dated record) |
-
-The previous project's storyboard is historical only and lives in
-`docs/archive/storyboard-v1/`. Do not build from it.
 
 Regenerate the HTML reading copy from the repository root after editing the
 Markdown (Python dependencies: `markdown-it-py` and `beautifulsoup4`):

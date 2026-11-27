@@ -1,15 +1,10 @@
 # Game Brief: Passionate Story V2
 
-**Status:** the user selected **《合格女婿》** on 2026-10-29 and requested a full
-story draft with six stages and three endings. The latest user revision sets
-stage 4 to three sisters (three bosses), stage 5 to father 林建輝, and stage 6
-to mother 沈馨芳 as the true final boss: eight family bosses across six stages.
-The full draft is awaiting review in `design/narrative/story-draft.html` (editable
-source: `design/narrative/story-draft.md`; discussion:
-`design/narrative/story-discussion.md`). The sisters are provisionally written as 小雨's three
-older sisters; their names, individual scenes, combat concepts, and the proposed
-third ending remain open for review. Godot and the Claude/Codex responsibilities
-remain confirmed.
+**Status** — Vincent approved the fifth draft of 《合格女婿》 on 2026-10-31 and
+confirmed it for the fresh Godot build on 2026-11-27. The story has six stages,
+eight family bosses, and three endings. The stage 4 rewrite for the simultaneous
+three-sister fight is pending. For decisions made since this brief was drafted,
+use the [decision record](../docs/confirmed.md).
 
 **One-sentence pitch:** A sincere young man completes his girlfriend's family's
 six tests, discovers that their approval entails endless demands, and must
@@ -91,5 +86,4 @@ visual target and Godot integration constraints.
 and the user approves both its feel and its representative art in context.
 
 **Source:** `design/narrative/story-draft.md` records the selected direction and the current
-draft, with previous proposals retained for comparison. `docs/archive/README.md`
-explains the recovered historical storyboard and its limits.
+draft, with previous proposals retained for comparison.

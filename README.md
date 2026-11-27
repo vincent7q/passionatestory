@@ -1,27 +1,22 @@
 # Passionate Story V2
 
-A fresh Godot game project based on the story idea for **熱血物語：見家長**
-(*Meeting the Parents*).
-
-The player believes he is rescuing his girlfriend. The hidden truth is a family
-test, with a connection to the parents' own history. V2 starts from that premise;
-the previous implementation and production decisions are not carried forward.
+A 2D Godot beat-'em-up based on **《合格女婿》**. 陳以曦 thinks he is rescuing
+林小雨. Her family sees each fight as a test of his worth. After he passes,
+the player chooses what he does with their approval.
 
 ## Current State
 
-Repository cleanup and collaboration setup are complete. There is no
-`project.godot`, production artwork, or game test suite yet. The exact Godot
-version and technical setup are the next development decisions.
+The fifth story draft is approved. Godot setup is next. The first playable
+milestone takes the player from the depot gate to 林以亮’s assessment stamp.
 
 ## Start Here
 
+- [Project progress / 開發進度](docs/progress.md) — current state and where to resume.
 - [Game brief](design/game-brief.md): the story idea and proposed first slice.
-- [Project progress](docs/progress.md): the single project status tracker.
 - [Development plan](docs/plan.md): the immediate handoff.
-- [Story draft](design/narrative/README.md): the active story under review.
+- [Read 《合格女婿》](design/narrative/story-draft.html)
 - [Art guide](docs/art/README.md): specifications, ownership, and handoffs.
 - [Asset manifest](docs/art/asset-manifest.json): shared asset status.
-- [Story archive](docs/archive/README.md): recovered historical storyboard, for reference.
 - [Repository guidelines](AGENTS.md): instructions for both assistants.
 - [Cleanup record](docs/cleanup-v2.md): recovery and changes made.
 

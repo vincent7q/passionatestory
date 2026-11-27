@@ -39,6 +39,5 @@ placeholders before requesting a batch of production art.
 
 Keep `docs/progress.md` (status) and `docs/plan.md` (handoff) current. CCGS may create implementation stories under
 `production/` when needed; they must point to this plan and shared art manifest.
-Do not regenerate the storyboard or derive a full five-stage backlog during
-setup. Do not reinstate the old web game, backend, scoring formulas, or art assets.
+Use the approved 《合格女婿》 draft and scope initial development to the depot encounter.
 Retain screenshots for visible changes and report what was actually verified.

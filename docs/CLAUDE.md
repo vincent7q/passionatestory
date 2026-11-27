@@ -1,7 +1,7 @@
 # Project Documentation
 
 Keep the project small: `progress.md` tracks status, `plan.md` holds the next
-handoff, `art/` coordinates art, and `archive/` holds the historical storyboard.
+handoff, and `art/` coordinates art.
 Consult `AGENTS.md` for role boundaries and authority.
 
 Record actual Godot setup and executable commands when the project exists.

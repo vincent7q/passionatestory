@@ -34,7 +34,7 @@ files that project uses; read it first in a new session. It may add to these rul
 
 Passionate Story V2 restarts the game from its story idea, using Godot. No game project, production art, or executable game tests exist yet. Old architecture, balance values, resolution, art style, and task completion are not V2 decisions.
 
-Read `design/game-brief.md`, `docs/progress.md`, `docs/plan.md`, and `docs/art/README.md` before working. The active story draft is in `design/narrative/`. `docs/archive/` preserves historical source material; its original FINAL labels and technical instructions do not approve V2 requirements. Follow current user decisions and active project documents over historical references or generic skill examples.
+Read `design/game-brief.md`, `docs/progress.md`, `docs/plan.md`, and `docs/art/README.md` before working. Use the approved 《合格女婿》 fifth draft in `design/narrative/` and the revisions in `docs/confirmed.md`. Follow current user decisions and active project documents over historical references or generic skill examples.
 
 ## Responsibilities & Structure
 

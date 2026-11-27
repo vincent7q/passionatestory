@@ -1,6 +1,6 @@
 # Claude's Review of《合格女婿》Story Draft / Claude 對《合格女婿》故事草稿的意見
 
-> **Path note (2026-10-29):** the files named below moved. The draft is now `design/narrative/story-draft.md`, this review is `design/narrative/story-review-claude.md`, and the recovered originals are in `docs/archive/storyboard-v1/`. See `design/narrative/story-discussion.md` T-09. The text below is kept as written.
+> **Reader note (2026-11-27)** — The paths in this October review describe the project at the time. For the current story and decisions, see the [fifth draft](story-draft.md) and [decision record](../../docs/confirmed.md).
 
 **Reviewer / 審閱者:** Claude (Godot implementation owner / Godot 開發負責人)
 **Date / 日期:** 2026-10-29

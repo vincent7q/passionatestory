@@ -24,9 +24,5 @@ None yet.
 - The rules block is in `AGENTS.md` only: `CLAUDE.md` imports `AGENTS.md`, so Claude reads it too.
 - Roles (`AGENTS.md`): Claude builds the Godot game, Codex produces the art, you approve story, scope and visual direction.
 - `docs/progress.md` is the status file and `docs/plan.md` the next handoff; both are imported by `CLAUDE.md`. `docs/art/` coordinates the art, with `asset-manifest.json`.
-- `docs/archive/` keeps historical source material that `AGENTS.md` treats as non-binding; `discuss/archieve/` (sic) holds older discussions. Both are left as they are.
+- `docs/archive/character-name-input.md` is a worksheet for the 《合格女婿》 cast.
 - Open questions for the owner are in `discuss/open-questions.md`; there is no `docs/questions.md`.
-
-## Open points for the owner
-
-- Rule 5 says to delete files nothing uses; keep `docs/archive/` as source material, or clean it up?

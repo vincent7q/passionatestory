@@ -6,7 +6,7 @@
 
 **本輪決定：** 你已選定《合格女婿》，並指定六個關卡與三種結局。第四關三姊妹、三位頭目；第五關父親林建輝；第六關母親沈馨芳。最終戰兩條血量；第一條歸零後，五名援軍每隔 10 秒進場一人，沈馨芳在第 60 秒帶著回復的第二條血量返場。
 
-**審閱狀態：** 以下是完整故事第五稿，已依 `story-discussion.md` 套用 T-02、T-03、T-04、T-05：第三關開頭確認考核、第四關停止討好、第五關看見代價，以及母親掌權與親戚不參加圍攻的安排。全文仍供你審閱；最終戰的血量、傷害及實際平衡仍待原型驗證。
+**審閱狀態：** 以下是完整故事第五稿，Vincent 已於 2026-10-31 批准。稿內已套用 T-02、T-03、T-04、T-05；第四關仍待依 Q-02 改為三姊妹同場對決。最終戰的血量、傷害及實際平衡仍待原型驗證。
 
 [故事總覽](#story-overview) · [主要角色](#characters) · [序章](#prologue) ·
 [第一關](#stage-one) · [第二關](#stage-two) · [第三關](#stage-three) ·
@@ -926,8 +926,7 @@
 本稿已套用 `design/narrative/story-discussion.md` 的 T-02、T-03、T-04、T-05；HTML 閱讀版依本 Markdown 同步產生。
 三姊妹的具體身分與姓名、各段台詞及結局細節仍可繼續修改。章節代號用來方便討論，尚未作為正式遊戲資源 ID。
 
-此時維持故事審閱。Claude 的遊戲開發仍依 CCGS 進行，不因改完故事就展開整個六關製作。
-原有分鏡已移到 `docs/archive/storyboard-v1/` 作為歷史參考（內容與校驗碼不變）；本稿現位於 `design/narrative/story-draft.md`。
+Vincent 已確認以《合格女婿》第五稿重建。首個可玩目標是物流站對決與蓋章；第四關三姊妹同場對決的修訂待套用。[開發進度](../../docs/progress.md)
 
 ---
 
@@ -939,7 +938,7 @@
 以下保留選定《合格女婿》之前的三案比較與更早的中英文提案。
 目前的故事草稿是本文件上方的六關三結局版本；下方舊稿供比較，不再作為當前候選方向。
 
-（下方舊稿提到的 `idea/`、`discuss/` 等路徑為當時位置；2026-10-29 起，原有分鏡位於 `docs/archive/storyboard-v1/`，討論檔位於 `design/narrative/story-discussion.md`。）
+（下方提案保留寫作當時的路徑與工作建議。現行決議見[決議紀錄](../../docs/confirmed.md)。）
 
 # Codex 新故事提案：通關之後，你還要證明甚麼？
 
@@ -1360,7 +1359,7 @@ Claude 的遊戲開發繼續使用 CCGS；現階段只討論故事，未更動�
 **狀態：** 第一版討論草稿；所有新故事設定均為提案，待你審閱。
 
 這份草稿回應你希望重新思考分鏡故事的要求，從原本的核心構想出發。
-它參考了[舊版分鏡](../../docs/archive/storyboard-v1/README.md)，尤其是家庭喜劇、誇張武打、
+它參考了當時的舊版分鏡，尤其是家庭喜劇、誇張武打、
 第一次見家長吃飯，以及兩代人之間的連結。角色姓名、人物關係、地點與事件都可以重新設計。
 
 你在訊息中同時使用了 `disscuss/` 和 `discuss/`。這份文件沿用根目錄中既有的
@@ -1670,7 +1669,7 @@ Claude 繼續透過 CCGS 進行遊戲開發。Codex 可以透過既有的美術�
 **Status:** First discussion draft; all new story choices are proposals for user review.
 
 This draft follows the request to rethink the storyboard from its underlying
-idea. It draws on the [historical storyboard](../../docs/archive/storyboard-v1/README.md),
+idea. It draws on the earlier storyboard,
 especially its family comedy, exaggerated martial arts, first family dinner,
 and connection between generations. Names, relationships, locations, and events
 can all change.
