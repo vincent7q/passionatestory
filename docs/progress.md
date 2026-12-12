@@ -12,6 +12,9 @@
 | Now / 現況 | Godot 4.7.2 stable was verified in October. This checkout has no `project.godot`, playable scene, or tested game command. 十月已核對編輯器版本；專案及可玩場景尚待建立。 |
 | Next / 下一步 | Claude runs `/setup-engine godot`, opens the new 2D project on Windows, and records the working command. Use GDScript, keyboard input actions, and a 640×360 base. Claude 建立專案、實際開啟並記錄啟動指令。 [Setup handoff / 設定交接](plan.md) |
 
+**2026-12-09 · Local art tooling.** On this Windows machine, `C:\Blender\blender.exe` reports Blender 5.2.2 LTS. Codex verified that it can run Blender Python (`bpy`) in background mode.
+OpenSCAD 2026.10.29 at `C:\OpenSCAD\openscad.com` exported a test cube to STL from the command line.
+
 ## First playable milestone / 第一個可玩目標
 
 **From the depot gate to the first stamp.** Start with one placeholder fighter. 林以亮 lowers his shoulder and charges. Can you step out of his lane and hit back while he recovers? After the fight he mentions 阿曦’s repair work, then stamps「保護能力」. The stamp lets the player see what the family was measuring. [Depot scene / 物流站對決](../design/narrative/story-draft.html#stage-one)
